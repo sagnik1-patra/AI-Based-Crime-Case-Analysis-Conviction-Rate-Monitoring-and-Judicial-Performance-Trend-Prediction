@@ -1,0 +1,69 @@
+{
+    "project_name": "AIS-Based Crime Case Analysis",
+    "algorithm": "Artificial Immune System - Clonal Selection",
+    "dataset": "RS_Session_269_AU_1090_A_to_D.csv",
+    "total_records": 5,
+    "years": [
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25"
+    ],
+    "statistics": {
+        "total_cases_launched": 61920,
+        "total_cases_penalized": 36890,
+        "average_cases_launched": 12384.0,
+        "average_cases_penalized": 7378.0,
+        "average_annual_ratio": 53.562217409502544
+    },
+    "ais_parameters": {
+        "population_size": 30,
+        "generations": 80,
+        "selected_antibodies": 5,
+        "clones_per_antibody": 10,
+        "mutation_rate": 0.15
+    },
+    "evaluation_results": {
+        "Cases_Launched": {
+            "Target": "Cases_Launched",
+            "Model": "AIS Clonal Selection Regression",
+            "MAE": 8638.67857142857,
+            "MSE": 120688074.495153,
+            "RMSE": 10985.812418531139,
+            "R2_Score": -2.2196954990535347,
+            "R2_Percentage": -221.96954990535346,
+            "AIS_Final_Training_Fitness": 35355090.72,
+            "AIS_Slope": 1031.7999999999993,
+            "AIS_Intercept": 10320.400000000001
+        },
+        "Cases_Penalized": {
+            "Target": "Cases_Penalized",
+            "Model": "AIS Clonal Selection Regression",
+            "MAE": 5219.735714285713,
+            "MSE": 50893677.12474488,
+            "RMSE": 7133.980454468941,
+            "R2_Score": -1.9379704526034645,
+            "R2_Percentage": -193.79704526034644,
+            "AIS_Final_Training_Fitness": 15241524.779999997,
+            "AIS_Slope": 1020.0999999999992,
+            "AIS_Intercept": 5337.800000000003
+        }
+    },
+    "generated_files": [
+        "ais_accuracy_graph.png",
+        "ais_heatmap.png",
+        "ais_comparison_graph.png",
+        "ais_result_graph.png",
+        "ais_prediction_graph.png",
+        "ais_convergence_graph.png",
+        "ais_results.csv",
+        "ais_predictions.csv",
+        "ais_processed_dataset.csv",
+        "ais_crime_case_analysis.h5",
+        "ais_crime_case_model.pkl",
+        "ais_config.yaml",
+        "ais_metadata.json"
+    ],
+    "generated_on": "2026-12-06T14:46:45.540030"
+}
