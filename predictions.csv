@@ -1,0 +1,6 @@
+Year,Cases_Launched_Actual,Cases_Launched_Predicted_LOOCV,Cases_Launched_Selected_Model,Cases_Launched_Absolute_Error,Cases_Penalized_Actual,Cases_Penalized_Predicted_LOOCV,Cases_Penalized_Selected_Model,Cases_Penalized_Absolute_Error
+2020-21,3082,13221.13,Support Vector Regression,10139.13,525,7962.63,Support Vector Regression,7437.63
+2021-22,22016,11217.36,Support Vector Regression,10798.64,13488,7029.6,Support Vector Regression,6458.4
+2022-23,10381,13221.34,Support Vector Regression,2840.34,6953,7961.9,Support Vector Regression,1008.9
+2023-24,14384,11218.9,Support Vector Regression,3165.1,7109,7883.9,Support Vector Regression,774.9
+2024-25,12057,12382.69,Support Vector Regression,325.69,8815,7031.19,Support Vector Regression,1783.81
