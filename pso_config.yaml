@@ -1,0 +1,31 @@
+project_name: PSO-Based Crime Case Analysis
+algorithm: Particle Swarm Optimization
+dataset: RS_Session_269_AU_1090_A_to_D.csv
+records: 5
+features:
+- Year_Index
+targets:
+- Cases_Launched
+- Cases_Penalized
+pso_parameters:
+  n_particles: 40
+  iterations: 150
+  inertia: 0.7
+  cognitive: 1.5
+  social: 1.5
+  random_state: 42
+validation: Leave-One-Out Cross-Validation
+metrics:
+- MAE
+- MSE
+- RMSE
+- R2
+visualizations:
+- pso_accuracy_graph.png
+- pso_heatmap.png
+- pso_comparison_graph.png
+- pso_result_graph.png
+- pso_prediction_graph.png
+- pso_convergence_graph.png
+limitations: Five annual observations are insufficient for reliable forecasting or
+  generalization.

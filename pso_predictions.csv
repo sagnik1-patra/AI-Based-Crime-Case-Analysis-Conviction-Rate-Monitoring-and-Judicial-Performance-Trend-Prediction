@@ -1,0 +1,6 @@
+Year,pso_Cases_Launched_Actual,pso_Cases_Launched_Predicted_LOOCV,pso_Cases_Launched_Absolute_Error,pso_Cases_Launched_Model,pso_Cases_Penalized_Actual,pso_Cases_Penalized_Predicted_LOOCV,pso_Cases_Penalized_Absolute_Error,pso_Cases_Penalized_Model
+2020-21,3082.0,21178.0,18096.0,PSO Optimized Linear Regression,525.0,12557.0,12032.0,PSO Optimized Linear Regression
+2021-22,22016.0,6782.0,15234.0,PSO Optimized Linear Regression,13488.0,3302.14,10185.86,PSO Optimized Linear Regression
+2022-23,10381.0,12884.75,2503.75,PSO Optimized Linear Regression,6953.0,7484.25,531.25,PSO Optimized Linear Regression
+2023-24,14384.0,13000.86,1383.14,PSO Optimized Linear Regression,7109.0,8950.57,1841.57,PSO Optimized Linear Regression
+2024-25,12057.0,18033.5,5976.5,PSO Optimized Linear Regression,8815.0,10323.0,1508.0,PSO Optimized Linear Regression

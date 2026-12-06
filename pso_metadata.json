@@ -1,0 +1,71 @@
+{
+    "project_name": "PSO-Based Crime Case Analysis",
+    "algorithm": "Particle Swarm Optimization",
+    "dataset": "RS_Session_269_AU_1090_A_to_D.csv",
+    "total_records": 5,
+    "years": [
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25"
+    ],
+    "statistics": {
+        "total_cases_launched": 61920,
+        "total_cases_penalized": 36890,
+        "average_cases_launched": 12384.0,
+        "average_cases_penalized": 7378.0,
+        "average_annual_ratio": 53.562217409502544
+    },
+    "pso_parameters": {
+        "n_particles": 40,
+        "iterations": 150,
+        "inertia": 0.7,
+        "cognitive": 1.5,
+        "social": 1.5
+    },
+    "evaluation_results": {
+        "Cases_Launched": {
+            "Target": "Cases_Launched",
+            "Model": "PSO Optimized Linear Regression",
+            "MAE": 8638.67861955693,
+            "MSE": 120688075.65433773,
+            "RMSE": 10985.8124712894,
+            "R2_Score": -2.219695529978064,
+            "R2_Percentage": -221.96955299780637,
+            "PSO_Final_Training_Fitness": 35355090.72,
+            "PSO_Slope": 1031.799993750997,
+            "PSO_Intercept": 10320.399928026032,
+            "Average_Fold_Fitness": 28489863.066785704
+        },
+        "Cases_Penalized": {
+            "Target": "Cases_Penalized",
+            "Model": "PSO Optimized Linear Regression",
+            "MAE": 5219.735721132656,
+            "MSE": 50893677.16336612,
+            "RMSE": 7133.980457175791,
+            "R2_Score": -1.9379704548329761,
+            "R2_Percentage": -193.7970454832976,
+            "PSO_Final_Training_Fitness": 15241524.779999997,
+            "PSO_Slope": 1020.1000235534977,
+            "PSO_Intercept": 5337.799945504952,
+            "Average_Fold_Fitness": 12349747.665357139
+        }
+    },
+    "generated_files": [
+        "pso_accuracy_graph.png",
+        "pso_heatmap.png",
+        "pso_comparison_graph.png",
+        "pso_result_graph.png",
+        "pso_prediction_graph.png",
+        "pso_convergence_graph.png",
+        "pso_results.csv",
+        "pso_predictions.csv",
+        "pso_processed_dataset.csv",
+        "pso_crime_case_analysis.h5",
+        "pso_crime_case_model.pkl",
+        "pso_config.yaml",
+        "pso_metadata.json"
+    ],
+    "generated_on": "2026-12-06T14:49:25.930719"
+}
