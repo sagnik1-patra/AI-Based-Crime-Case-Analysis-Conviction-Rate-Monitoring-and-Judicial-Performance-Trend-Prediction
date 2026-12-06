@@ -1,0 +1,32 @@
+project_name: AI-Based Crime Case Analysis
+dataset: RS_Session_269_AU_1090_A_to_D.csv
+records: 5
+features:
+- Year_Index
+targets:
+- Cases_Launched
+- Cases_Penalized
+models:
+- Linear Regression
+- Ridge Regression
+- Decision Tree
+- Random Forest
+- Support Vector Regression
+- KNN Regression
+selected_models:
+  Cases_Launched: Support Vector Regression
+  Cases_Penalized: Support Vector Regression
+validation: Leave-One-Out Cross-Validation
+metrics:
+- MAE
+- MSE
+- RMSE
+- R2
+visualizations:
+- accuracy_graph.png
+- heatmap.png
+- comparison_graph.png
+- result_graph.png
+- prediction_graph.png
+limitations: Only five annual observations; forecasting performance cannot be established
+  reliably.

@@ -1,0 +1,57 @@
+{
+    "project_name": "AI-Based Crime Case Analysis",
+    "full_project_title": "AI-Based Crime Case Analysis, Conviction Rate Monitoring and Judicial Performance Trend Prediction",
+    "dataset": "RS_Session_269_AU_1090_A_to_D.csv",
+    "total_records": 5,
+    "years": [
+        "2020-21",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25"
+    ],
+    "statistics": {
+        "total_cases_launched": 61920,
+        "total_cases_penalized": 36890,
+        "average_cases_launched": 12384.0,
+        "average_cases_penalized": 7378.0,
+        "average_annual_ratio": 53.562217409502544
+    },
+    "best_models": {
+        "Cases_Launched": {
+            "model_name": "Support Vector Regression",
+            "MAE": 5453.779347909264,
+            "MSE": 47520826.25456306,
+            "RMSE": 6893.535105775778,
+            "R2_Score": -0.26775235285791665,
+            "R2_Percentage": -26.775235285791666
+        },
+        "Cases_Penalized": {
+            "model_name": "Support Vector Regression",
+            "MAE": 3492.72895972684,
+            "MSE": 20365923.191302933,
+            "RMSE": 4512.861973438024,
+            "R2_Score": -0.17567611452754917,
+            "R2_Percentage": -17.567611452754917
+        }
+    },
+    "selected_models": {
+        "Cases_Launched": "Support Vector Regression",
+        "Cases_Penalized": "Support Vector Regression"
+    },
+    "generated_files": [
+        "crime_case_analysis.h5",
+        "crime_case_models.pkl",
+        "config.yaml",
+        "metadata.json",
+        "results.csv",
+        "predictions.csv",
+        "processed_dataset.csv",
+        "accuracy_graph.png",
+        "heatmap.png",
+        "comparison_graph.png",
+        "result_graph.png",
+        "prediction_graph.png"
+    ],
+    "generated_on": "2026-12-06T14:44:08.244349"
+}
